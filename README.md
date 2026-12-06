@@ -1,66 +1,101 @@
+<!-- Animated Waving Header -->
 <p align="center">
-  <img src="./profile-banner.svg" alt="Yash Sawant — Product Builder & Aspiring Product Manager Banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0F766E,100:0284C7&height=210&section=header&text=Yash%20Sawant&fontSize=54&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Product%20Builder%20%C2%B7%20Aspiring%20Product%20Manager%20%C2%B7%20AI%20%26%20Product%20Design&descAlignY=62&descSize=17" alt="Yash Sawant Header" width="100%" />
 </p>
 
+<!-- Animated Typing Tagline -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/yash-sawant-52545127b/"><img src="https://img.shields.io/badge/LinkedIn-Yash_Sawant-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/YSawant772005">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=2DD4BF&center=true&vCenter=true&width=760&lines=I+understand+problems+%26+think+like+a+Product+Manager;I+design+PRDs%2C+user+journeys%2C+UX+flows+%26+system+contracts;I+build+AI%2C+Agentic+ML+%26+Full-Stack+MVPs+that+actually+ship;Intern+%40+Yantra3loka+LLP+%C2%B7+CS+(AI+%26+ML)+'27" alt="Typing SVG" />
+  </a>
+</p>
+
+<!-- Social Links & Profile Counter -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/yash-sawant-52545127b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:yashsawant479@gmail.com"><img src="https://img.shields.io/badge/Email-yashsawant479%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Intern-Yantra3loka_LLP-1E293B?style=for-the-badge" alt="Intern at Yantra3loka LLP" />
-  <img src="https://img.shields.io/badge/Focus-Product_Management_%2B_AI_Products-0284C7?style=for-the-badge" alt="Focus" />
+  <img src="https://img.shields.io/badge/Intern-Yantra3loka_LLP-1E293B?style=for-the-badge" alt="Intern @ Yantra3loka LLP" />
+  <img src="https://komarev.com/ghpvc/?username=YSawant772005&label=Profile%20Views&color=0284C7&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-## About Me — The Product Builder Mindset
+### 💡 How I Think & Work as a Product Manager + Product Builder
 
-> *"I understand problems, think like a product person, design solutions, and use technology and AI to bring those solutions to life."*
+Most student repositories only show *what code was written*. Every flagship project on this profile is built around **Product Ownership**—starting with the human/business bottleneck, defining non-negotiable rules before coding, and validating outcomes honestly:
 
-I'm a final-year **Computer Science (AI & ML)** undergraduate at **A. P. Shah Institute of Technology, University of Mumbai (Class of 2027)** and currently an **Intern at [Yantra3loka LLP](http://yantra3loka.com/)** (Sep 2026 – Present), gaining hands-on experience across **AI, Agentic Machine Learning, LLM workflows, DevOps, UI/UX**, and full-stack product engineering.
-
-Most student portfolios show isolated code snippets without context. Every flagship repository here is approached through the **complete product lifecycle**:
-
-```text
-1. Problem & User Research  ──►  2. PRDs, API & DB Contracts  ──►  3. UX & Architecture Trade-Offs  ──►  4. Tested Build & Honest Evaluation
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧠 Product Management Brain</h4>
+      <ul>
+        <li><b>Problem Discovery &amp; Framing:</b> Field/user pain analysis, actor mapping, and separating core MVP loops from V2 bloat.</li>
+        <li><b>Spec-First Contracts:</b> Writing PRDs, <code>API_Contract.md</code>, <code>UI_Flow_and_Routes.md</code>, <code>Database_Schema.md</code>, and <code>traceability-matrix.md</code> before UI/backend drift occurs.</li>
+        <li><b>Data Honesty &amp; Trust UX:</b> Enforcing explicit <code>unavailable</code> tuition states instead of fake <code>$0</code>, immutable invoice snapshots, and clickable page provenance.</li>
+        <li><b>Empirical Integrity:</b> Benchmarking AI systems with zero data leakage and reporting negative results openly instead of hiding them.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚙️ Technical &amp; AI Execution</h4>
+      <ul>
+        <li><b>Current Training / Internship:</b> <b>Yantra3loka LLP</b> (Sep 2026 – Present) — hands-on AI, Agentic Machine Learning, LLM workflows, DevOps, and UI/UX.</li>
+        <li><b>AI &amp; Document Systems:</b> Intelligent CPU/GPU OCR routing, multi-PDF RAG (<code>pgvector</code>, Docling), GraphRAG (Neo4j), and 4-bit quantized TurboVec search.</li>
+        <li><b>Full-Stack &amp; Distributed MVPs:</b> FastAPI, Vue 3 (TypeScript), Flutter (Web &amp; Android), .NET 10, Java 17 Spring Boot, PostgreSQL, RabbitMQ, Redis, and Docker.</li>
+        <li><b>Hackathon Ownership:</b> National Hackathon <b>Top 15 / 250+</b> (SurplusServe) &amp; Department Hackathon <b>Winner</b> (AS/400 Modernization).</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Flagship Product & Systems Portfolio (Pinned)
+### 🚀 Flagship Products & My PM / Builder Ownership
 
-| Product | The Problem Solved | Key Product / Architecture Decision | Stack |
+| Product | Problem Identified | My PM &amp; Product-Builder Decisions | Tech Stack |
 |---|---|---|---|
-| **[AP-0086 OCR Routing Service](https://github.com/YSawant772005/Scanned-Document-Intake-OCR-Routing-Service)** | Mixed PDFs burn GPU OCR budget on digital/blank pages & crash under burst uploads | 4-way page router (`DIGITAL`/`SCANNED`/`BLANK`/`UNCERTAIN`) + Redis Lua admission control + Postgres outbox | FastAPI · Celery · PaddleOCR · PostgreSQL · Prometheus |
-| **[University Shortlisting Tool](https://github.com/YSawant772005/Uni-grp-prj)** | Indian Master's applicants get opaque match scores & fake `$0` tuition numbers | 8-question onboarding + 42-table provenance schema + explicit `unavailable` money honesty | Vue 3 · TypeScript · FastAPI · PostgreSQL 16 · NGINX |
-| **[QuickBite Delivery Platform](https://github.com/YSawant772005/Quick-bitee)** | Mobile retries duplicate orders; naive workers drop mid-flight transitions | `Idempotency-Key` checkout + transactional outbox + version-guarded RabbitMQ workers & traceability matrix | Flutter · FastAPI · PostgreSQL · RabbitMQ · Docker |
-| **[Vector-Brain (Notebook LLM Lite)](https://github.com/YSawant772005/Vector-Brain)** | Students lose trust in AI study tools without exact page provenance | Docling page-aware chunking + local 384-d FastEmbed + `pgvector` HNSW + Groq SSE page citations | Vue 3 · FastAPI · Docling · pgvector · Groq |
-| **[GraphRAG for Scientific Literature](https://github.com/YSawant772005/graphrag-scientific-literature)** | Teams adopt GraphRAG assuming it always beats vector search | Anti-leakage 200-query benchmark over 5,000 PubMed abstracts; honestly defaulted to vector-only after negative graph-expansion result | Python · Neo4j · Streamlit · SentenceTransformers |
-| **[NovaKart Legacy Modernization](https://github.com/YSawant772005/ecommerce-legacy-new)** | Rewriting an ASP.NET MVC 5 monolith risks breaking tax, cart & stock rules | Locked Legacy Behavior Contract & Migration Matrix before migrating to .NET 10 + Vue 3 (41 xUnit tests) | .NET 10 · C# · EF Core · Vue 3 · TypeScript · Playwright |
+| **[AP-0086 OCR Routing Service](https://github.com/YSawant772005/Scanned-Document-Intake-OCR-Routing-Service)** | Mixed PDFs burn GPU OCR cost on digital/blank pages &amp; crash on bursts | Designed 4-way page triage (`DIGITAL`/`SCANNED`/`BLANK`/`UNCERTAIN`), Redis Lua admission limits, and auditable `decision_log.md` + `risk_register.md` | `FastAPI` `Celery` `PaddleOCR` `PostgreSQL` `Prometheus` |
+| **[University Shortlisting Tool](https://github.com/YSawant772005/Uni-grp-prj)** | Indian Master's portals conflate eligibility vs. fit &amp; fake missing tuition as `$0` | Authored API/UI/DB specs, 8-question onboarding, explicit `unavailable` money honesty, and deferred 6 non-MVP features deliberately | `Vue 3` `TypeScript` `FastAPI` `PostgreSQL` `NGINX` |
+| **[QuickBite Delivery Platform](https://github.com/YSawant772005/Quick-bitee)** | Mobile retries duplicate orders; naive workers drop mid-flight transitions | Enforced `traceability-matrix.md` Definition-of-Done, `Idempotency-Key` checkout, transactional outbox, and failure-injection recovery | `Flutter` `FastAPI` `PostgreSQL` `RabbitMQ` `Docker` |
+| **[SurplusServe NGO App](https://github.com/Harsh280705/Surplus_Serve_NGO_App)** | Event &amp; restaurant surplus spoils before nearby NGOs can coordinate pickup | Led field research, donor/NGO/volunteer journey mapping &amp; 22-day MVP scoping in a 4-person team (**Top 15 / 250+ National Hackathon**) | `Flutter` `Dart` `Firebase` `Google Maps` |
+| **[GraphRAG Scientific Literature](https://github.com/YSawant772005/graphrag-scientific-literature)** | AI teams adopt Knowledge Graph RAG without verifying if it beats vector search | Built anti-leakage 200-query PubMedQA benchmark over 5,000 abstracts; honestly kept vector-only as default after negative graph result | `Python` `Neo4j` `Streamlit` `MiniLM` |
+| **[Vector-Brain (Notebook LLM Lite)](https://github.com/YSawant772005/Vector-Brain)** | Students distrust AI study tools without verifiable page citations | Made page-level provenance (`filename` + `page_number`) a core schema invariant using Docling + local FastEmbed + `pgvector` | `Vue 3` `FastAPI` `Docling` `pgvector` `Groq SSE` |
+| **[NovaKart Legacy Modernization](https://github.com/YSawant772005/ecommerce-legacy-new)** | Rewriting legacy ASP.NET MVC 5 monoliths silently breaks tax, cart &amp; stock math | Authored `LEGACY_BEHAVIOR_CONTRACT.md` &amp; `MIGRATION_MATRIX.md` first, preserving 18% GST &amp; cart merge across 41 xUnit + Playwright tests | `.NET 10` `C#` `Vue 3` `EF Core` `Playwright` |
+| **[DevAssist TurboVec](https://github.com/YSawant772005/DEVASSISTBOT-TURBOVEC)** | Devs need fast local SDK Q&amp;A without Docker/DB overhead or ranking drift | Scoped zero-infra local tool; upgraded FAISS to 4-bit TurboVec + exact float32 re-scoring &amp; server-side Groq key isolation | `Python` `FastAPI` `TurboVec` `Vue 3` `WebSockets` |
+| **[Inclusive Career Platform](https://github.com/YSawant772005/Disability_project_fol)** | Job portals ignore visual, hearing, motor &amp; cognitive constraints | Avoided unnecessary GenAI; built deterministic 9-domain scoring, WCAG 2.1 contrast, and MediaPipe gesture experiments | `JavaScript` `HTML/CSS` `Firebase` `WCAG 2.1` |
+
+*Also collaborating on **[yantra3loka/ShikshaCompass](https://github.com/yantra3loka/ShikshaCompass)** and **[Polyglot Order Management (Java 17)](https://github.com/YSawant772005/ecommerce-order-management-java)**.*
 
 ---
 
-## Additional Products & Hackathon Builds
+### 🛠️ Product, AI & Engineering Toolkit
 
-- **[DevAssist TurboVec](https://github.com/YSawant772005/DEVASSISTBOT-TURBOVEC):** Local programming RAG assistant upgraded from FAISS to **4-bit quantized TurboVec** with exact float32 re-scoring and WebSocket streaming.
-- **[Polyglot Order Management (Java 17)](https://github.com/YSawant772005/ecommerce-order-management-java):** Separates PostgreSQL transactional truth (immutable checkout snapshots), MongoDB sparse catalogs, and Elasticsearch admin search via RabbitMQ outbox so search outages never break checkout.
-- **[Inclusive Career Discovery Platform](https://github.com/YSawant772005/Disability_project_fol):** WCAG 2.1 accessibility-first career assessment covering 9 functional domains with deterministic scoring and MediaPipe gesture input experiments.
-- **SurplusServe & AS/400 Modernization:** National Hackathon Top 15/250+ (NGO food redistribution MVP built in 22 days) & Department Hackathon Winner (IBM AS/400 enterprise data workflow).
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,fastapi,ts,vue,flutter,dart,cs,dotnet,java,spring,postgres,mongodb,redis,docker,nginx,figma,git,github,aws,firebase&perline=10" alt="Tech Stack Icons" />
+</p>
 
----
-
-## Product & Technical Toolkit
-
-| Dimension | Capabilities & Tools |
-|---|---|
-| **Product Management** | Problem Discovery · User Research · PRDs · User Stories · RICE & Impact–Effort Prioritization · API & DB Contracts · Risk Registers |
-| **Product Design & UX** | User Journey Mapping · Information Architecture · Wireframing (Figma) · Edge-State UX · WCAG 2.1 Accessibility |
-| **AI & Agentic Systems** | Agentic ML · LLM Fine-Tuning · RAG & GraphRAG · `pgvector` · Neo4j · Docling · FastEmbed · TurboVec · Retrieval Evaluation |
-| **Engineering & DevOps** | Python (FastAPI) · TypeScript / Vue 3 · Flutter (Dart) · .NET 10 (C#) · Java 17 (Spring Boot) · PostgreSQL · Redis · RabbitMQ · Docker · NGINX |
+<p align="center">
+  <img src="https://img.shields.io/badge/PM-Discovery_%C2%B7_PRDs_%C2%B7_RICE_%C2%B7_Roadmaps-0F766E?style=flat-square" alt="PM" />
+  <img src="https://img.shields.io/badge/UX-User_Journeys_%C2%B7_Wireframes_%C2%B7_WCAG_2.1-0284C7?style=flat-square" alt="UX" />
+  <img src="https://img.shields.io/badge/AI-Agentic_ML_%C2%B7_RAG_%C2%B7_GraphRAG_%C2%B7_pgvector-7C3AED?style=flat-square" alt="AI" />
+  <img src="https://img.shields.io/badge/Ops-RabbitMQ_%C2%B7_Celery_%C2%B7_Prometheus_%C2%B7_Docker-EA580C?style=flat-square" alt="Ops" />
+</p>
 
 ---
 
-## Let's Collaborate
+### 📊 Live GitHub Activity
 
-Open to **Product Management Internships / APM / Product Builder** opportunities and collaborating with **startup founders & businesses** on product scoping, UI/UX, AI workflows, and web/mobile MVPs.
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YSawant772005&theme=tokyonight&hide_border=true&border_radius=10" alt="Yash Sawant GitHub Streak" />
+</p>
 
+---
+
+### 🤝 Let's Connect & Build
+
+- **Looking for:** Product Management Internships, APM / Founder's Office / Product Builder roles, and high-impact software & AI collaborations.
 - **LinkedIn:** [linkedin.com/in/yash-sawant-52545127b](https://www.linkedin.com/in/yash-sawant-52545127b/)
 - **Email:** [yashsawant479@gmail.com](mailto:yashsawant479@gmail.com)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:0F766E,100:0284C7&height=110&section=footer" alt="Footer Wave" width="100%" />
+</p>
