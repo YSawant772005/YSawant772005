@@ -47,7 +47,7 @@ I like building products from start to finish: understanding what users actually
 
 ---
 
-### ðŸš€ Products I've Built &amp; My PM Role
+### Products I've Built &amp; My PM Role
 
 | Project | The Problem | My Key Product Decision | Stack |
 |---|---|---|---|
